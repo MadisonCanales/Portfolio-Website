@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Madison's Portfolio</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #fff7f8;
+      color: #5b3b45;
+      line-height: 1.6;
+    }
+
+    nav {
+      background: #f7c8d5;
+      padding: 15px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    nav h1 {
+      font-size: 24px;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 20px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #5b3b45;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .hero {
+      min-height: 90vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      background: linear-gradient(to bottom, #ffdbe5, #fff7f8);
+      padding: 20px;
+    }
+
+    .hero img {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 6px solid white;
+      margin-bottom: 20px;
+    }
+
+    .hero h2 {
+      font-size: 48px;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      max-width: 600px;
+      font-size: 18px;
+      margin: 0 auto;
+    }
+
+    .btn {
+      margin-top: 25px;
+      padding: 12px 28px;
+      background: #e89ab2;
+      color: white;
+      border: none;
+      border-radius: 30px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #d67d99;
+    }
+
+    section {
+      padding: 80px 10%;
+    }
+
+    h3 {
+      font-size: 36px;
+      margin-bottom: 30px;
+      text-align: center;
+    }
+
+    .about {
+      text-align: center;
+      max-width: 800px;
+      margin: auto;
+    }
+
+    .skills-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+    }
+
+    .skill-card {
+      background: white;
+      padding: 25px;
+      border-radius: 20px;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+    }
+
+    .project-card {
+      background: white;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+      transition: 0.3s;
+    }
+
+    .project-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .project-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .project-content {
+      padding: 20px;
+    }
+
+    footer {
+      background: #f7c8d5;
+      text-align: center;
+      padding: 20px;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+
+<body>
+  <nav>
+    <h1>Madison</h1>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <section class="hero">
+    <img src="https://via.placeholder.com/180" alt="Madison portrait" />
+    <h2>Hi, I'm Madison!</h2>
+    <p>
+      Graphic designer and creative developer passionate about branding,
+      digital design, and creating playful experiences online.
+    </p>
+    <a href="#projects" class="btn">View My Work</a>
+  </section>
+
+  <section id="about">
+    <h3>About Me</h3>
+    <div class="about">
+      <p>
+        I’m a designer who loves combining creativity and technology to build
+        beautiful visual experiences. My style is playful, feminine, and modern,
+        and I enjoy working on branding, social content, and web design projects.
+      </p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h3>My Skills</h3>
+    <div class="skills-container">
+      <div class="skill-card">
+        <h4>HTML</h4>
+        <p>Building clean website structures.</p>
+      </div>
+      <div class="skill-card">
+        <h4>CSS</h4>
+        <p>Creating stylish and responsive layouts.</p>
+      </div>
+      <div class="skill-card">
+        <h4>Brand Design</h4>
+        <p>Logos, packaging, and visual identity.</p>
+      </div>
+      <div class="skill-card">
+        <h4>Adobe Creative Suite</h4>
+        <p>Photoshop, Illustrator, and InDesign.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h3>Projects</h3>
+    <div class="projects">
+      <div class="project-card">
+        <img src="https://via.placeholder.com/400x200" alt="Brand Identity Project" />
+        <div class="project-content">
+          <h4>Brand Identity Project</h4>
+          <p>A full branding system including logo design, packaging, and social media graphics.</p>
+        </div>
+      </div>
+      <div class="project-card">
+        <img src="https://via.placeholder.com/400x200" alt="Event Banner Design" />
+        <div class="project-content">
+          <h4>Event Banner Design</h4>
+          <p>Custom illustrated banners designed for sorority events and themed mixers.</p>
+        </div>
+      </div>
+      <div class="project-card">
+        <img src="https://via.placeholder.com/400x200" alt="Portfolio Website" />
+        <div class="project-content">
+          <h4>Portfolio Website</h4>
+          <p>A personal website coded using HTML and CSS to showcase my creative work.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h3>Contact</h3>
+    <div class="about">
+      <p>Email: maddylynncanles@icloud.com</p>
+      <p>Instagram: @maddy.canales</p>
+      <p>GitHub: github.com/MadisonCanales</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Madison Portfolio</p>
+  </footer>
+</body>
+</html>
